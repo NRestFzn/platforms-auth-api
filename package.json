@@ -1,0 +1,27 @@
+{
+  "dependencies": {
+    "axios": "^1.13.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.11"
+  },
+  "name": "google-auth-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "start": "nodemon main.js"
+  },
+  "keywords": [
+    "Google",
+    "Google OAuth",
+    "google",
+    "google oauth",
+    "Google OAuth API",
+    "google oauth api"
+  ],
+  "author": "Nashir Resta Fauzian",
+  "license": "ISC",
+  "type": "commonjs"
+}
